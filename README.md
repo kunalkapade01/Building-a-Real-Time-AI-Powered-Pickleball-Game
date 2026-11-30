@@ -1,10 +1,10 @@
 <img width="720" height="490" alt="pickleball image" src="https://github.com/user-attachments/assets/dd41df23-6e0c-484b-8150-c406ba972c98" />
 
-# 🏓 Building a Real-Time Pickleball Agent with Spanner Omni: On-Device GraphRAG:
+# 🏓 Building a Real-Time Pickleball Agent with Spanner Omni: On-Device GraphRAG
 
 ### Real-Time Agentic AI-Powered Pickleball Game and Tactical Analytics Platform
 
-## 🌟 Project Overview
+## 🌟 Project Overview:-
 
 - An interactive, AI-powered Pickleball Tactical Game Arena that combines real-time gameplay simulation with intelligent sports analytics using Google Cloud technologies. 
 - Built with Python and Flask, the platform integrates Google Cloud Spanner Omni's relational and graph capabilities with Google Gemini to transform gameplay events into structured match intelligence.
@@ -12,7 +12,7 @@
 
 ---
 
-## 🎮 Features
+## 🎮 Features:
 
 - **Animated Visual Court Arena:** 2.5D visual pickleball court with animated playable characters (You vs OmniBot-3000) and realistic 60 FPS wiffle ball trajectory physics.
 - **Spanner Omni Graph Engine:** Each rally shot and counter-response logs shot nodes (`s1:Shot`, `s2:Shot`) and transition relationships (`[:TRANSITIONED_TO]`) directly in Spanner.
@@ -22,7 +22,7 @@
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ Technology Stack:
 
 - **Programming Language:** Python
 - **Backend Framework:** Flask
@@ -30,7 +30,7 @@
 - **AI Model:** Google Gemini
 - **Graph Technology:** Graph GQL and graph-based telemetry
 - **Frontend:** HTML, CSS, JavaScript
-- **Browser APIs:** Web Audio API
+- **Browser APIs:** Web Audio API, FastAPI
 - **Containerization:** Docker
 
 ---
